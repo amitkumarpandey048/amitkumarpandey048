@@ -72,9 +72,7 @@ I enjoy exploring datasets, identifying patterns, understanding business problem
 
 ### 📌 GitHub Profile Metrics
 
-## 📊 GitHub Profile Metrics
-
-\<p align="center">   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amitkumarpandey048&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amitkumarpandey048\&theme=tokyonight)"     alt="GitHub Profile Summary"     width="100%"   /> \</p>
+<p align="center">   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amitkumarpandey048&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amitkumarpandey048\&theme=tokyonight)"     alt="GitHub Profile Summary"     width="100%"   /> \</p>
 
 \<p align="center">   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amitkumarpandey048&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amitkumarpandey048\&theme=tokyonight)"     alt="GitHub Profile Stats"     width="49%"   />   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amitkumarpandey048&theme=tokyonight&utcOffset=5.5](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amitkumarpandey048\&theme=tokyonight\&utcOffset=5.5)"     alt="Productive Time"     width="49%"   /> \</p>
 
