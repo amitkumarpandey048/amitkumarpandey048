@@ -52,49 +52,6 @@ I enjoy exploring datasets, identifying patterns, understanding business problem
 - 🌱 Exploring PySpark, REST APIs and CI/CD concepts.
 - 🎯 Goal: Become a skilled Data Analyst and solve real-world business problems using data.
 
----
-
-
-## 📊 GitHub Analytics Dashboard
-
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=amitkumarpandey048&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    alt="GitHub Statistics"
-    height="180"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=amitkumarpandey048&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages"
-    height="180"
-  />
-</p>
-
-## 📌 GitHub Profile Metrics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amitkumarpandey048&theme=tokyonight" alt="GitHub Profile Stats" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amitkumarpandey048&theme=tokyonight&utcOffset=5.5" alt="Productive Time" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amitkumarpandey048&theme=tokyonight" alt="Repositories Per Language" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amitkumarpandey048&theme=tokyonight" alt="Most Commit Languages" width="49%" />
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
- <img src="https://streak-stats.demolab.com?user=amitkumarpandey048&theme=tokyonight&hide_border=true&border_radius=10" width="75%" alt="GitHub contribution streak"/>
-</p>
-
-
-
-## 🗓️ Contribution Calendar
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/amitkumarpandey048" width="100%" alt="GitHub contribution calendar"/>
-</p>
 
 ## 🚀 Featured Projects
 
@@ -212,6 +169,48 @@ I enjoy exploring datasets, identifying patterns, understanding business problem
 - [ ] Exploratory Data Analysis
 - [ ] PySpark and Data Engineering
 - [ ] Real-world Business Intelligence projects
+
+## 📊 GitHub Analytics Dashboard
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=amitkumarpandey048&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Statistics"
+    height="180"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=amitkumarpandey048&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
+</p>
+
+## 📌 GitHub Profile Metrics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amitkumarpandey048&theme=tokyonight" alt="GitHub Profile Stats" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amitkumarpandey048&theme=tokyonight&utcOffset=5.5" alt="Productive Time" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amitkumarpandey048&theme=tokyonight" alt="Repositories Per Language" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amitkumarpandey048&theme=tokyonight" alt="Most Commit Languages" width="49%" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+ <img src="https://streak-stats.demolab.com?user=amitkumarpandey048&theme=tokyonight&hide_border=true&border_radius=10" width="75%" alt="GitHub contribution streak"/>
+</p>
+
+
+
+## 🗓️ Contribution Calendar
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/amitkumarpandey048" width="100%" alt="GitHub contribution calendar"/>
+</p>
+
 
 ---
 
