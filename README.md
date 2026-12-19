@@ -1,38 +1,257 @@
-<h1 align="center">Hi 👋, I'm Amit Kumar Pandey</h1>
-<h3 align="center">A Data Analyst & aspiring ML engineer from India</h3>
+ <!-- ===================================================== -->
+<!-- AMIT KUMAR PANDEY | GITHUB PROFILE README -->
+<!-- GitHub: amitkumarpandey048 -->
+<!-- ===================================================== -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=amitkumarpandey048&label=Profile%20views&color=0e75b6&style=flat" alt="amitkumarpandey048" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=amitkumarpandey048" alt="amitkumarpandey048" /></a> </p>
-
-- 🔭 I’m currently working on **Sales Dashboard**
-
-- 🌱 I’m currently learning **PySpark, RestAPIs, CI/CD Concept**
-
-- 👯 I’m looking to collaborate on [Crime Pattern Detection Using Historical Crime Data](https://github.com/amitkumarpandey048/Crime-Pattern-Detection-Using-Historical-Crime-Data)
-
-- 🤝 I’m looking for help with [Crime Pattern Detection Using Historical Crime Data](https://github.com/amitkumarpandey048/Crime-Pattern-Detection-Using-Historical-Crime-Data)
-
-- 👨‍💻 All of my projects are available at [https://github.com/amitkumarpandey048/Portfolio](https://github.com/amitkumarpandey048/Portfolio)
-
-- 💬 Ask me about **Data Analyst**
-
-- 📫 How to reach me **amitkumarpandey048@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1NLFCVXjrYocg6Opje-xRmcjBIqAUMbfw/view?usp=sharing](https://drive.google.com/file/d/1NLFCVXjrYocg6Opje-xRmcjBIqAUMbfw/view?usp=sharing)
-
-- ⚡ Fun fact **I am a Freelancer**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/amitkumarpandey091" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="amitkumarpandey091" height="30" width="40" /></a>
+<!-- HEADER BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Amit%20Kumar%20Pandey&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Analyst%20%7C%20Data%20Engineer%20%7C%20Business%20Intelligence&descSize=16&descAlignY=58" width="100%" alt="Amit Kumar Pandey profile banner"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com/amplify/" target="_blank" rel="noreferrer"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+<!-- INTRODUCTION -->
+<h1 align="center">Hi 👋, I'm Amit Kumar Pandey</h1>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=amitkumarpandey048&show_icons=true&locale=en&layout=compact" alt="amitkumarpandey048" /></p>
+<h3 align="center">
+  Data Analyst | SQL | Python | Excel | Power BI | Business Intelligence
+</h3>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=amitkumarpandey048&show_icons=true&locale=en" alt="amitkumarpandey048" /></p>
+<p align="center">
+  Transforming data into meaningful insights and smarter business decisions.
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amitkumarpandey048&" alt="amitkumarpandey048" /></p>
+<p align="center">
+  <a href="https://github.com/amitkumarpandey048">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="mailto:amitkumarpandey048@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/amitkumarpandey048/Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=amitkumarpandey048&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm an Information Technology graduate and Data Annotation professional interested in Data Analytics, Business Intelligence and Data Engineering.
+
+I enjoy exploring datasets, identifying patterns, understanding business problems and presenting meaningful insights through data visualization.
+
+- 🎓 B.Tech in Information Technology – ABES Engineering College (2025).
+- 💼 Approximately 1 year of combined Data Annotation experience.
+- 📊 Interested in Data Analytics, Business Intelligence and Data Engineering.
+- 🐍 Working with Python, SQL, Excel, Power BI and Tableau.
+- 🔍 Interested in Data Cleaning, EDA, KPI Analysis and Data Visualization.
+- 🚀 Currently building analytical projects and improving my technical skills.
+- 🌱 Exploring PySpark, REST APIs and CI/CD concepts.
+- 🎯 Goal: Become a skilled Data Analyst and solve real-world business problems using data.
+
+---
+
+## 📊 GitHub Analytics Dashboard
+
+<p align="center">
+  <img src="https://ghstats.dev/api/card?username=amitkumarpandey048&theme=tokyonight" width="100%" alt="GitHub analytics dashboard"/>
+</p>
+
+### 📌 GitHub Profile Metrics
+
+<p align="center">
+  <img src="https://ghstats.dev/api/mini?username=amitkumarpandey048&metric=repos&style=for-the-badge" alt="Total public repositories"/>
+  <img src="https://ghstats.dev/api/mini?username=amitkumarpandey048&metric=stars&style=for-the-badge" alt="Total stars"/>
+  <img src="https://ghstats.dev/api/mini?username=amitkumarpandey048&metric=commits&style=for-the-badge" alt="Total commits"/>
+</p>
+
+<p align="center">
+  <img src="https://ghstats.dev/api/mini?username=amitkumarpandey048&metric=contributions&style=for-the-badge" alt="Total contributions"/>
+  <img src="https://ghstats.dev/api/mini?username=amitkumarpandey048&metric=followers&style=for-the-badge" alt="Followers"/>
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=amitkumarpandey048&theme=tokyonight&hide_border=true&border_radius=10" width="75%" alt="GitHub contribution streak"/>
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amitkumarpandey048&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph"/>
+</p>
+
+---
+
+## 🗓️ Contribution Calendar
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/amitkumarpandey048" width="100%" alt="GitHub contribution calendar"/>
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=amitkumarpandey048&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub trophies"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Crime Pattern Detection Using Historical Crime Data
+
+**Tech Stack:** Python, Machine Learning, HTML, CSS, JavaScript, APIs
+
+- Analyzed historical crime datasets to identify patterns and support crime prediction.
+- Implemented a Naive Bayes classification approach.
+- Reported model accuracy of 93.07% in the project documentation.
+
+🔗 **[Explore Repository](https://github.com/amitkumarpandey048/Crime-Pattern-Detection-Using-Historical-Crime-Data)**
+
+### 2. Personal Portfolio Website
+
+**Tech Stack:** HTML, CSS, JavaScript
+
+- Developed a personal portfolio to showcase professional skills, experience and projects.
+- Created a web presence for career opportunities and professional networking.
+
+🔗 **[Explore Repository](https://github.com/amitkumarpandey048/Portfolio)**
+
+### 3. Car Rental Application
+
+**Tech Stack:** Next.js, MongoDB, Mongoose, Tailwind CSS, Stripe
+
+- Developed a web-based car rental application.
+- Explored database integration, payment processing and application workflows.
+
+🔗 **[Explore Repository](https://github.com/amitkumarpandey048/car-rental)**
+
+### 4. Serverless Website
+
+**Tech Stack:** HTML and Web Technologies
+
+- Created a serverless website project.
+- Explored web deployment and cloud-based application concepts.
+
+🔗 **[Explore Repository](https://github.com/amitkumarpandey048/serverless_website)**
+
+### 5. AI-Powered Data Analytics & Business Intelligence Platform
+
+**Tech Stack:** React.js, Python, FastAPI, Power BI, SQL, Pytest
+
+- Working on an analytics-focused platform combining data processing and business intelligence.
+- Focused on transforming business data into useful insights and analytical outputs.
+
+🔗 **[Add Project Repository Link](YOUR_ANALYTICS_PROJECT_LINK)**
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Programming skills"/>
+</p>
+
+### Data Analytics & Visualization
+<p>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+</p>
+
+### Frameworks & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,mongodb,mysql,git,github,vscode" alt="Frameworks and developer tools"/>
+</p>
+
+### Core Analytics Concepts
+
+- Data Cleaning and Data Preparation
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- KPI Reporting
+- Business Intelligence
+- Statistical Analysis
+- Data Quality and Validation
+- Dashboard Development
+
+---
+
+## 💼 Professional Experience
+
+**Data Annotation Professional**
+
+- Worked on image and video annotation workflows.
+- Performed data labeling, validation and quality checks.
+- Reviewed annotations and identified inconsistencies.
+- Developed attention to detail and an understanding of data quality processes.
+
+**Experience:** Approximately 1 year combined.
+
+---
+
+## 🎓 Education
+
+| Qualification | Institution | Year |
+|:---|:---|:---:|
+| B.Tech – Information Technology | ABES Engineering College, Ghaziabad | 2025 |
+| Diploma – Electrical Engineering | Little Flower Polytechnic, Gorakhpur | 2022 |
+
+---
+
+## 📚 Currently Learning
+
+- [ ] Advanced SQL and analytical queries
+- [ ] Excel and business reporting
+- [ ] Power BI, DAX and Power Query
+- [ ] Python and Pandas
+- [ ] Statistics for Data Analytics
+- [ ] Exploratory Data Analysis
+- [ ] PySpark and Data Engineering
+- [ ] Real-world Business Intelligence projects
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/amitkumarpandey048">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:amitkumarpandey048@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/amitkumarpandey048/Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my profile! ⭐</b>
+</p>
+
+<p align="center">
+  <i>Keep Learning. Keep Building. Keep Growing. 🚀</i>
+</p>
+
+<!-- FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=100&section=footer" width="100%" alt="Profile footer"/>
+</p>
