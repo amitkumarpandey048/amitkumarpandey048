@@ -88,11 +88,6 @@ I enjoy exploring datasets, identifying patterns, understanding business problem
  <img src="https://streak-stats.demolab.com?user=amitkumarpandey048&theme=tokyonight&hide_border=true&border_radius=10" width="75%" alt="GitHub contribution streak"/>
 </p>
 
-## 📈 Contribution Activity Graph
-
-<p align="center">
-  <img src="./assets/activity-graph.svg" alt="GitHub contribution activity graph" />
-</p>
 
 
 ## 🗓️ Contribution Calendar
@@ -100,14 +95,6 @@ I enjoy exploring datasets, identifying patterns, understanding business problem
 <p align="center">
   <img src="https://ghchart.rshah.org/409ba5/amitkumarpandey048" width="100%" alt="GitHub contribution calendar"/>
 </p>
-
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="./assets/trophies.svg" width="100%" alt="GitHub trophies" />
-</p>
----
 
 ## 🚀 Featured Projects
 
