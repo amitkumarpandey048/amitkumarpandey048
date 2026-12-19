@@ -54,11 +54,38 @@ I enjoy exploring datasets, identifying patterns, understanding business problem
 
 ---
 
+
 ## 📊 GitHub Analytics Dashboard
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=amitkumarpandey048&theme=tokyonight" width="100%" alt="GitHub analytics dashboard"/>
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=amitkumarpandey048&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Statistics"
+    height="180"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=amitkumarpandey048&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
 </p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=amitkumarpandey048&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+    width="70%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=amitkumarpandey048&theme=tokyo-night&hide_border=true&area=true"
+    alt="GitHub Contribution Activity"
+    width="100%"
+  />
+</p>
+
 
 ### 📌 GitHub Profile Metrics
 
