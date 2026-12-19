@@ -70,17 +70,17 @@ I enjoy exploring datasets, identifying patterns, understanding business problem
   />
 </p>
 
-### 📌 GitHub Profile Metrics
+## 📌 GitHub Profile Metrics
 
-<p align="center">   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amitkumarpandey048&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amitkumarpandey048\&theme=tokyonight)"     alt="GitHub Profile Summary"     width="100%"   /> \</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amitkumarpandey048&theme=tokyonight" alt="GitHub Profile Stats" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amitkumarpandey048&theme=tokyonight&utcOffset=5.5" alt="Productive Time" width="49%" />
+</p>
 
-\<p align="center">   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amitkumarpandey048&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amitkumarpandey048\&theme=tokyonight)"     alt="GitHub Profile Stats"     width="49%"   />   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amitkumarpandey048&theme=tokyonight&utcOffset=5.5](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=amitkumarpandey048\&theme=tokyonight\&utcOffset=5.5)"     alt="Productive Time"     width="49%"   /> \</p>
-
-\<p align="center">   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amitkumarpandey048&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amitkumarpandey048\&theme=tokyonight)"     alt="Repositories Per Language"     width="49%"   />   \<img     src="[https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amitkumarpandey048&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amitkumarpandey048\&theme=tokyonight)"     alt="Most Commit Languages"     width="49%"   /> \</p>
-
-
----
-
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amitkumarpandey048&theme=tokyonight" alt="Repositories Per Language" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amitkumarpandey048&theme=tokyonight" alt="Most Commit Languages" width="49%" />
+</p>
 ## 🔥 Contribution Streak
 
 <p align="center">
