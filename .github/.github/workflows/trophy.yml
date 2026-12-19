@@ -1,0 +1,24 @@
+name: Update GitHub Trophies
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-trophies:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ryo-ma/github-profile-trophy@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: amitkumarpandey048
+          THEME: tokyonight
+          NO_BG: true
+          NO_FRAME: true
+          ROW: 1
+          COLUMN: 6
+          OUTPUT_FILE: assets/trophies.svg
