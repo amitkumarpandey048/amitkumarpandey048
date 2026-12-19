@@ -81,10 +81,11 @@ I enjoy exploring datasets, identifying patterns, understanding business problem
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amitkumarpandey048&theme=tokyonight" alt="Repositories Per Language" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amitkumarpandey048&theme=tokyonight" alt="Most Commit Languages" width="49%" />
 </p>
+
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=amitkumarpandey048&theme=tokyonight&hide_border=true&border_radius=10" width="75%" alt="GitHub contribution streak"/>
+ <img src="https://streak-stats.demolab.com?user=amitkumarpandey048&theme=tokyonight&hide_border=true&border_radius=10" width="75%" alt="GitHub contribution streak"/>
 </p>
 
 ---
@@ -108,7 +109,7 @@ I enjoy exploring datasets, identifying patterns, understanding business problem
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=amitkumarpandey048&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub trophies"/>
+  <img src="./assets/trophies.svg" width="100%" alt="GitHub trophies" />
 </p>
 
 ---
